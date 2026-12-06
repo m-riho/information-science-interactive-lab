@@ -1,0 +1,30 @@
+{
+  "base": "http://127.0.0.1:4180/information-science-interactive-lab/",
+  "browser": "158.0.8127.108",
+  "routes": [
+    "protocol",
+    "rfc",
+    "packet-switching",
+    "bandwidth",
+    "latency",
+    "ethernet",
+    "mac-learning",
+    "wifi",
+    "ipv4",
+    "arp",
+    "routing",
+    "napt"
+  ],
+  "checks": [
+    "production subpath",
+    "12 direct loads and reloads",
+    "history back",
+    "stage screenshots",
+    "controls visible at stage",
+    "320px no overflow",
+    "loop reverse-link highlight",
+    "no external requests/errors"
+  ],
+  "errors": [],
+  "external": []
+}

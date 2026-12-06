@@ -12,6 +12,8 @@ export type Route =
   | { kind: "material07"; slug: string }
   | { kind: "session08" }
   | { kind: "demo08"; slug: string }
+  | { kind: "session09" }
+  | { kind: "demo09"; slug: string }
   | { kind: "missing" };
 export function parseRoute(hash: string): Route {
   const path = hash.replace(/^#/, "") || "/";
@@ -22,6 +24,9 @@ export function parseRoute(hash: string): Route {
   if (path === "/sessions/06") return { kind: "session06" };
   if (path === "/sessions/07") return { kind: "session07" };
   if (path === "/sessions/08") return { kind: "session08" };
+  if (path === "/sessions/09") return { kind: "session09" };
+  const ninth = /^\/sessions\/09\/([a-z0-9-]+)$/.exec(path);
+  if (ninth?.[1]) return { kind: "demo09", slug: ninth[1] };
   const eighth = /^\/sessions\/08\/([a-z0-9-]+)$/.exec(path);
   if (eighth?.[1]) return { kind: "demo08", slug: eighth[1] };
   const seventh = /^\/sessions\/07\/([a-z0-9-]+)$/.exec(path);

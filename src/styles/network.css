@@ -1,0 +1,43 @@
+.net-lesson { font-size: 1.05rem; min-width: 0; }
+.net-meta { font-weight: 700; }
+.net-inputs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 215px), 1fr)); gap: 1rem; margin: 1rem 0; }
+.net-inputs label { display: flex; flex-direction: column; gap: .4rem; font-weight: 600; }
+.net-inputs input, .net-inputs select { min-width: 0; width: 100%; min-height: 44px; font: inherit; padding: .5rem; }
+.net-presets { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1rem 0; }
+.net-lesson button, .net-lesson summary { min-height: 44px; }
+.net-stage { border: 2px solid var(--brand); border-radius: 12px; padding: clamp(.6rem, 2vw, 1.5rem); margin-block: 1rem; overflow-wrap: anywhere; }
+.net-stage h2 { font-size: 1.35rem; }
+.net-flow { display: flex; flex-wrap: wrap; gap: .65rem; padding: 0; list-style: none; }
+.net-flow li { display: flex; align-items: center; gap: .4rem; }
+.net-node { padding: .7rem; border: 2px solid #666; border-radius: 8px; background: #fff; color: #24202a; }
+.net-flow [aria-current] .net-node { border: 3px solid var(--brand); background: var(--brand-light); font-weight: 800; }
+.net-scroll { overflow-x: auto; max-width: 100%; margin-block: 1rem; }
+.net-scroll table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.net-scroll th, .net-scroll td { text-align: left; padding: .65rem; border-bottom: 1px solid #ccc; }
+.net-scroll caption { text-align: left; font-weight: 700; margin-bottom: .5rem; }
+.net-question { background: #f6f2f7; padding: .7rem; margin-block: 1rem; border-radius: 6px; }
+.net-question summary { cursor: pointer; font-weight: 700; }
+.net-warning { border-left: 4px solid #875a19; background: #fff8e9; padding: 1rem; margin-top: 1rem; }
+.net-lesson [data-error]:not(:empty) { border: 2px solid #a11829; padding: 1rem; color: #811524; }
+.net-bits { font-family: monospace; display: flex; flex-wrap: wrap; gap: .2rem; font-size: 1.2rem; }
+.net-bit { padding: .15rem; border-bottom: 3px solid transparent; font-weight: 400; }
+.net-bit.network { background: var(--brand-light); border-bottom-color: var(--brand); font-weight: 800; }
+.net-octet { display: inline-flex; white-space: nowrap; }
+.net-calc-active { border-left: 5px solid var(--brand); padding-left: .6rem; background: var(--brand-light); }
+.net-metric { font-size: clamp(1.4rem, 4vw, 2rem); font-weight: 700; font-variant-numeric: tabular-nums; }
+.net-chart { width: 100%; min-width: 520px; height: auto; background: #faf8fc; }
+.net-chart text { font-family: sans-serif; fill: #282331; font-size: 15px; }
+.net-layer { border: 2px solid var(--brand); padding: .7rem; background: #f8f4fa; margin: .5rem 0; }
+.net-lesson :focus-visible { outline: 3px solid #146aab; outline-offset: 3px; }
+
+[data-calc-step="0"] tbody tr:first-child,
+[data-calc-step="1"] tbody tr:nth-child(2),
+[data-calc-step="2"] .net-metric,
+[data-bit-step="0"] .net-bits:nth-of-type(1),
+[data-bit-step="1"] .net-bits:nth-of-type(2),
+[data-bit-step="2"] .net-bits:nth-of-type(3),
+[data-wifi-step="0"] > p:nth-of-type(1),
+[data-wifi-step="1"] > p:nth-of-type(2),
+[data-wifi-step="2"] > p:nth-of-type(3) { outline: 2px solid var(--brand); outline-offset: 2px; background: var(--brand-light); }
+.lab.net-lab { overflow: visible; }
+.net-lab [data-slot="controls"] { position: sticky; top: 0; z-index: 3; padding-block: .4rem; background: var(--surface); border-bottom: 1px solid var(--border); }

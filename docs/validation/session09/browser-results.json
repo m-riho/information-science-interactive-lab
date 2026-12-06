@@ -1,0 +1,21 @@
+{
+  "browser": "158.0.8127.108",
+  "base": "http://127.0.0.1:4179/",
+  "report": [
+    "protocol: initial/keyboard/presets/selects/input validation/focus/step/auto end/pause/reset/speed/reduced motion/synthetic visibility/dispose/390px+320px",
+    "rfc: initial/keyboard/presets/selects/input validation/focus/step/auto end/pause/reset/speed/reduced motion/synthetic visibility/dispose/390px+320px",
+    "packet-switching: initial/keyboard/presets/selects/input validation/focus/step/auto end/pause/reset/speed/reduced motion/synthetic visibility/dispose/390px+320px",
+    "bandwidth: initial/keyboard/presets/selects/input validation/focus/step/auto end/pause/reset/speed/reduced motion/synthetic visibility/dispose/390px+320px",
+    "latency: initial/keyboard/presets/selects/input validation/focus/step/auto end/pause/reset/speed/reduced motion/synthetic visibility/dispose/390px+320px",
+    "ethernet: initial/keyboard/presets/selects/input validation/focus/step/auto end/pause/reset/speed/reduced motion/synthetic visibility/dispose/390px+320px",
+    "mac-learning: initial/keyboard/presets/selects/input validation/focus/step/auto end/pause/reset/speed/reduced motion/synthetic visibility/dispose/390px+320px",
+    "wifi: initial/keyboard/presets/selects/input validation/focus/step/auto end/pause/reset/speed/reduced motion/synthetic visibility/dispose/390px+320px",
+    "ipv4: initial/keyboard/presets/selects/input validation/focus/step/auto end/pause/reset/speed/reduced motion/synthetic visibility/dispose/390px+320px",
+    "arp: initial/keyboard/presets/selects/input validation/focus/step/auto end/pause/reset/speed/reduced motion/synthetic visibility/dispose/390px+320px",
+    "routing: initial/keyboard/presets/selects/input validation/focus/step/auto end/pause/reset/speed/reduced motion/synthetic visibility/dispose/390px+320px",
+    "napt: initial/keyboard/presets/selects/input validation/focus/step/auto end/pause/reset/speed/reduced motion/synthetic visibility/dispose/390px+320px",
+    "All special actions, XSS-safe invalid IPv4, ARP gateway, NAPT reply/layers, direct reload, OS reduced motion, existing session/demo smoke checks, no external requests/page errors"
+  ],
+  "errors": [],
+  "external": []
+}
